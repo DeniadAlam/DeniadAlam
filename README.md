@@ -20,7 +20,7 @@ Three projects run in your browser: [Rangpur in 3D](https://deniadalam.github.io
 
 ## Research
 
-**ProbeGuard** (in progress). A framework that detects and blocks disguised prompt injection attacks in retrieval-augmented generation, tested on a benchmark of 1,000 adversarial samples.
+**ProbeGuard** (in progress). A framework to detect and block disguised prompt injection attacks in retrieval-augmented generation, with a benchmark of 1,000 adversarial samples being built to test it.
 
 **MLPO** (submitted to *Machine Learning with Applications*). A multi-layer way of organising prompts for advisory systems, studied through career guidance.
 
