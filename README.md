@@ -1,42 +1,72 @@
-<img src="assets/header.svg" alt="Md. Deniad Alam. Data analysis, Power BI and language models. Dhaka, Bangladesh." width="100%">
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Md. Deniad Alam. A pixel tiger cub jumps and waves in front of a sunset over the Sundarbans.">
 
-I'm a computer science graduate of American International University-Bangladesh. I work with data in Power BI, Python and R, and I research how to make language models safer and more useful. I'm looking for a role as a data analyst, Power BI analyst or in AI and machine learning.
+<p align="center">
+<a href="https://www.linkedin.com/in/mddeniadalam"><img src="assets/l-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://data.mendeley.com/datasets/msmhb5fmf6/1"><img src="assets/l-dataset.svg" height="36" alt="Published dataset"></a>
+<a href="https://deniadalam.github.io/plscr-rangpur-3d/"><img src="assets/l-walk.svg" height="36" alt="Walk through Rangpur in 3D"></a>
+<a href="https://deniadalam.github.io/kuri/"><img src="assets/l-kuri.svg" height="36" alt="Visit the Kuri plant shop"></a>
+</p>
 
-**[LinkedIn](https://www.linkedin.com/in/mddeniadalam)** · **[Published dataset](https://data.mendeley.com/datasets/msmhb5fmf6/1)**
+<p align="center"><img src="https://komarev.com/ghpvc/?username=DeniadAlam&label=Profile+views&color=F58A24&style=for-the-badge" alt="Profile views"></p>
 
-## Data and machine learning
+## 🐯 A little about me
 
-| <a href="https://github.com/DeniadAlam/Atlas-Lab--Power-BI"><img src="assets/hr.svg" alt="HR attrition in Power BI"></a> | <a href="https://github.com/DeniadAlam/Food_Recommendation-Machine_Learning"><img src="assets/food.svg" alt="Hybrid food recommender"></a> |
-| --- | --- |
-| <a href="https://github.com/DeniadAlam/Data-Science"><img src="assets/lda.svg" alt="Finding topics in 500 news stories"></a> | <a href="https://github.com/DeniadAlam/Data-Science-Individual-Task"><img src="assets/titanic.svg" alt="Who survived the Titanic"></a> |
+I'm a data analyst and researcher from Bangladesh, now studying for an MSc in Computer Science and Engineering at American International University-Bangladesh. By day I like finding the story in a messy dataset. My research is about language models: how to stop people tricking them, and how to make their advice more useful.
 
-## Apps and the web
+I'm open to roles in data analysis, Power BI, and AI and machine learning.
 
-| <a href="https://github.com/DeniadAlam/plscr-rangpur-3d"><img src="assets/rangpur.jpg" alt="Rangpur in 3D"></a> | <a href="https://github.com/DeniadAlam/kuri"><img src="assets/kuri.jpg" alt="Kuri plant shop"></a> |
-| --- | --- |
-| <a href="https://github.com/DeniadAlam/Advanced_Programming_With_Java-Academic_Course"><img src="assets/java.svg" alt="Three Spring Boot backends"></a> | <a href="https://github.com/DeniadAlam/WebTech_Project"><img src="assets/canteen.svg" alt="University canteen, online"></a> |
+```python
+deniad = {
+    "based_in": "Dhaka, Bangladesh",
+    "studying": "MSc in CSE at AIUB, since September 2026",
+    "languages": ["Python", "R", "Java", "SQL"],
+    "analysis": ["Power BI", "Excel", "pandas", "NumPy", "Matplotlib"],
+    "machine_learning": ["scikit-learn", "XGBoost", "TextBlob", "LDA"],
+    "backend": ["Spring Boot", ".NET", "MySQL", "PostgreSQL"],
+    "researching": ["prompt injection", "RAG", "prompt orchestration"],
+    "certified_in": ["Power BI", "SQL", "Python", "Excel", "Cisco IT Essentials"],
+}
+```
 
-Three projects run in your browser: [Rangpur in 3D](https://deniadalam.github.io/plscr-rangpur-3d/), the [school campus](https://deniadalam.github.io/plscr-campus-3d/) and the [Kuri plant shop](https://deniadalam.github.io/kuri/).
+<img src="assets/tools.svg" width="100%" alt="Tools: Power BI, Python, R, MySQL, pandas, NumPy, scikit-learn, Jupyter, Java, Spring Boot, PostgreSQL, .NET, three.js, Git">
 
-## Research
+## 🏆 Research
 
-**ProbeGuard** (in progress). A framework to detect and block disguised prompt injection attacks in retrieval-augmented generation, with a benchmark of 1,000 adversarial samples being built to test it.
+<img src="assets/award.svg" width="100%" alt="Best presentation of its session at ICSRS 2026 in Rome. ProbeGuard, presented by co-author Md. Aurongojeb Lishad.">
 
-**MLPO** (submitted to *Machine Learning with Applications*). A multi-layer way of organising prompts for advisory systems, studied through career guidance.
+**ProbeGuard: Generalizable Detection of Indirect Prompt Injection in RAG via Semantic Reasoning and Structured Evidence**<br>
+Accepted for publication and oral presentation at the 10th International Conference on System Reliability and Safety (ICSRS 2026), Rome, Italy, 23 to 25 November 2026. The conference is technically co-sponsored by Politecnico di Milano and the IEEE Reliability Society Italy Chapter.<br>
+With Md. Aurongojeb Lishad and Md. Eftekhar Rahman.
 
-**[Bengali newspaper coverage dataset](https://data.mendeley.com/datasets/msmhb5fmf6/1)** (undergraduate thesis). Headlines and articles on the same stories from five Bangladeshi newspapers, open for research on media bias.
+**MLPO: A Multi-Layer Prompt Orchestration Framework for LLM-Based Advisory Systems**<br>
+Under review, second round, at *Machine Learning with Applications*. A career guidance case study.
 
-## Tools I use
+**[Bengali Newspaper Common Coverage Article Dataset](https://data.mendeley.com/datasets/msmhb5fmf6/1)**<br>
+Published on Mendeley Data. The same stories as told by five Bangladeshi newspapers, for research on media bias.
 
-| Area | Tools |
-| --- | --- |
-| **Analysis** | Power BI, SQL, Excel, pandas, NumPy, Matplotlib |
-| **Machine learning** | scikit-learn, XGBoost, TextBlob, topic modelling |
-| **Languages** | Python, R, Java |
-| **Frameworks** | Spring Boot, .NET |
+## 🚀 Projects
 
-Certified in Power BI data analysis, SQL foundations, Python and Excel for data analysis, and Cisco IT Essentials.
+<p align="center">
+<a href="https://github.com/DeniadAlam/Atlas-Lab--Power-BI"><img src="assets/hr.svg" width="49%" alt="HR attrition in Power BI"></a>
+<a href="https://github.com/DeniadAlam/plscr-rangpur-3d"><img src="assets/rangpur.svg" width="49%" alt="Rangpur in 3D"></a>
+<a href="https://github.com/DeniadAlam/Food_Recommendation-Machine_Learning"><img src="assets/food.svg" width="49%" alt="Hybrid food recommender"></a>
+<a href="https://github.com/DeniadAlam/Data-Science"><img src="assets/lda.svg" width="49%" alt="Finding topics in 500 news stories"></a>
+<a href="https://github.com/DeniadAlam/kuri"><img src="assets/kuri.svg" width="49%" alt="Kuri plant shop"></a>
+<a href="https://github.com/DeniadAlam/Data-Science-Individual-Task"><img src="assets/titanic.svg" width="49%" alt="Who survived the Titanic"></a>
+<a href="https://github.com/DeniadAlam/Advanced_Programming_With_Java-Academic_Course"><img src="assets/java.svg" width="49%" alt="Three Spring Boot backends"></a>
+<a href="https://github.com/DeniadAlam/WebTech_Project"><img src="assets/canteen.svg" width="49%" alt="University canteen, online"></a>
+</p>
 
-## Education
+## 🎓 Education
 
-BSc in Computer Science and Engineering, American International University-Bangladesh, 2022 to 2026. GPA 3.64 out of 4.00.
+| Degree | Where | When | Result |
+| --- | --- | --- | --- |
+| MSc in Computer Science and Engineering | American International University-Bangladesh | Sep 2026 to now | Ongoing |
+| BSc in Computer Science and Engineering | American International University-Bangladesh | Jan 2022 to Mar 2026 | CGPA 3.64 out of 4.00 |
+
+## 🐍 My year on GitHub
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeniadAlam/DeniadAlam/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/DeniadAlam/DeniadAlam/output/snake-light.svg" width="100%" alt="A snake eating its way through my contribution graph">
+</picture>
