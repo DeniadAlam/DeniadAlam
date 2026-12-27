@@ -11,7 +11,7 @@
 
 ## 🐯 A little about me
 
-I'm a data analyst and researcher from Bangladesh, now studying for an MSc in Computer Science and Engineering at American International University-Bangladesh. By day I like finding the story in a messy dataset. My research is about language models: how to stop people tricking them, and how to make their advice more useful.
+I'm a data analyst and researcher from Bangladesh, now studying for an MSc in Computer Science and Engineering at American International University-Bangladesh. I like finding the story in a messy dataset. My research is about language models: how to stop people tricking them, and how to make their advice more useful.
 
 I'm open to roles in data analysis, Power BI, and AI and machine learning.
 
