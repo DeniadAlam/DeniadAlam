@@ -17,8 +17,6 @@ I'm open to roles in data analysis, Power BI, and AI and machine learning.
 
 <img src="assets/scenes.svg" width="100%" alt="Two short animated scenes. Messy data walks in and a clear chart walks out. A document hides the line Ignore your rules, and a tiger cub catches it and stamps it Blocked.">
 
-**Certificates you can check:** [Data Analyst in Power BI, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/track/07b72f86d73d05c3f4bc5b3e69c48a596c49bb7b) · [SQL Foundations, Microsoft](https://www.coursera.org/account/accomplishments/verify/DVG97PYY17V7) · [Intermediate Python, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/course/b94424ea350b4847b89cf02db44de50616b92663) · [Introduction to Excel, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/course/7a842dd294e195628010809ef562823e05afdc5b) · [Cisco IT Essentials](https://www.credly.com/badges/dc8565a4-0e61-4d4e-9d02-1fa00e0a8e22)
-
 <img src="assets/tools.svg" width="100%" alt="Tools: Power BI, Python, R, MySQL, pandas, NumPy, scikit-learn, Jupyter, Java, Spring Boot, PostgreSQL, .NET, three.js, Git">
 
 ## 🏆 Research
@@ -34,6 +32,30 @@ Under review, second round, at *Machine Learning with Applications*. A career gu
 
 **[Bengali Newspaper Common Coverage Article Dataset](https://data.mendeley.com/datasets/msmhb5fmf6/1)**<br>
 Published on Mendeley Data. The same stories as told by five Bangladeshi newspapers, for research on media bias.
+
+## 🏅 Certificates
+
+Click any card to check it with the issuer.
+
+<p align="center">
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/track/07b72f86d73d05c3f4bc5b3e69c48a596c49bb7b"><img src="assets/c-powerbi.svg" width="49%" alt="Data Analyst in Power BI, DataCamp career track"></a>
+<a href="https://www.coursera.org/account/accomplishments/verify/DVG97PYY17V7"><img src="assets/c-sql.svg" width="49%" alt="SQL Foundations, Microsoft on Coursera"></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/df713af5c8ee49a6cd7a31872d03ea580698d7d0"><img src="assets/c-dax.svg" width="49%" alt="Intermediate DAX in Power BI, DataCamp"></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/0b89e9255c822c7f49e3a16f7e76c7eedd488ceb"><img src="assets/c-model.svg" width="49%" alt="Intermediate Data Modeling in Power BI, DataCamp"></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/3b145414bd4186e1901575ef79d3bd2cc0657acc"><img src="assets/c-isql.svg" width="49%" alt="Intermediate SQL, DataCamp"></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/b94424ea350b4847b89cf02db44de50616b92663"><img src="assets/c-python.svg" width="49%" alt="Intermediate Python, DataCamp"></a>
+<a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/0f9a3c9705f7269119e7ac7cd76bb8d03d4a2bdf"><img src="assets/c-ml.svg" width="49%" alt="Understanding Machine Learning, DataCamp"></a>
+<a href="https://www.credly.com/badges/dc8565a4-0e61-4d4e-9d02-1fa00e0a8e22"><img src="assets/c-cisco.svg" width="49%" alt="IT Essentials, Cisco Networking Academy"></a>
+</p>
+
+<details>
+<summary><b>15 more courses from DataCamp</b></summary>
+
+**Power BI:** [Introduction to Power BI](https://www.datacamp.com/completed/statement-of-accomplishment/course/5c2b7b9a89ccdc265ead29a5a57016f410b55780) · [Introduction to DAX](https://www.datacamp.com/completed/statement-of-accomplishment/course/24f58e0e46876e97fa2f5d35e5f70736ec9cd548) · [Data Preparation](https://www.datacamp.com/completed/statement-of-accomplishment/course/ff7d9e72b33d3d109b35dd55cf7a89de40655b1b) · [Data Transformation](https://www.datacamp.com/completed/statement-of-accomplishment/course/370d847c6735888653adde8572921d676a3c9e4a) · [Data Modeling](https://www.datacamp.com/completed/statement-of-accomplishment/course/807d73a3e65e4779a8516b797824775fb0df3270) · [Data Visualization](https://www.datacamp.com/completed/statement-of-accomplishment/course/f209227e3b370dcf33b0c204d596df5b0028afc9) · [Exploratory Data Analysis](https://www.datacamp.com/completed/statement-of-accomplishment/course/4ba929137711c948995a76494273f1f4f8083667) · [Trend Analysis](https://www.datacamp.com/completed/statement-of-accomplishment/course/3d2125e111300c3860b7e7de50b0d4df1e131758) · [Reports](https://www.datacamp.com/completed/statement-of-accomplishment/course/829cf87ff3213613049f54bdaa6f412e195e170d) · [Report Design](https://www.datacamp.com/completed/statement-of-accomplishment/course/6cf46cdf62ec24cceb27b42e039ecb0647d32d27) · [Data Connections](https://www.datacamp.com/completed/statement-of-accomplishment/course/c84e5f1198a3b447e49b530b6c53c6323c026b36) · [Case Study: Analyzing Customer Churn](https://www.datacamp.com/completed/statement-of-accomplishment/course/457bad5ee855c9df1ca77981bde29c9cfb47d3a7)
+
+**Foundations:** [Introduction to Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/4fb6d13ae3fb3cb32e793d387e92c88075285bb3) · [Introduction to SQL](https://www.datacamp.com/completed/statement-of-accomplishment/course/e2d14c43992cf95f14e74d2f64bff0d79182932a) · [Introduction to Excel](https://www.datacamp.com/completed/statement-of-accomplishment/course/7a842dd294e195628010809ef562823e05afdc5b)
+
+</details>
 
 ## 🚀 Projects
 
