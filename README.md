@@ -6,19 +6,17 @@ I'm a computer science graduate of American International University-Bangladesh.
 
 ## Data and machine learning
 
-| | |
-| --- | --- |
 | <a href="https://github.com/DeniadAlam/Atlas-Lab--Power-BI"><img src="assets/hr.svg" alt="HR attrition in Power BI"></a> | <a href="https://github.com/DeniadAlam/Food_Recommendation-Machine_Learning"><img src="assets/food.svg" alt="Hybrid food recommender"></a> |
+| --- | --- |
 | <a href="https://github.com/DeniadAlam/Data-Science"><img src="assets/lda.svg" alt="Finding topics in 500 news stories"></a> | <a href="https://github.com/DeniadAlam/Data-Science-Individual-Task"><img src="assets/titanic.svg" alt="Who survived the Titanic"></a> |
 
 ## Apps and the web
 
-| | |
-| --- | --- |
 | <a href="https://github.com/DeniadAlam/plscr-rangpur-3d"><img src="assets/rangpur.jpg" alt="Rangpur in 3D"></a> | <a href="https://github.com/DeniadAlam/kuri"><img src="assets/kuri.jpg" alt="Kuri plant shop"></a> |
+| --- | --- |
 | <a href="https://github.com/DeniadAlam/Advanced_Programming_With_Java-Academic_Course"><img src="assets/java.svg" alt="Three Spring Boot backends"></a> | <a href="https://github.com/DeniadAlam/WebTech_Project"><img src="assets/canteen.svg" alt="University canteen, online"></a> |
 
-Three of these run in your browser: [Rangpur in 3D](https://deniadalam.github.io/plscr-rangpur-3d/), the [school campus](https://deniadalam.github.io/plscr-campus-3d/) and the [Kuri plant shop](https://deniadalam.github.io/kuri/).
+Three projects run in your browser: [Rangpur in 3D](https://deniadalam.github.io/plscr-rangpur-3d/), the [school campus](https://deniadalam.github.io/plscr-campus-3d/) and the [Kuri plant shop](https://deniadalam.github.io/kuri/).
 
 ## Research
 
@@ -30,7 +28,7 @@ Three of these run in your browser: [Rangpur in 3D](https://deniadalam.github.io
 
 ## Tools I use
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Analysis** | Power BI, SQL, Excel, pandas, NumPy, Matplotlib |
 | **Machine learning** | scikit-learn, XGBoost, TextBlob, topic modelling |
