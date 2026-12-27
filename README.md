@@ -15,18 +15,9 @@ I'm a data analyst and researcher from Bangladesh, now studying for an MSc in Co
 
 I'm open to roles in data analysis, Power BI, and AI and machine learning.
 
-```python
-deniad = {
-    "based_in": "Dhaka, Bangladesh",
-    "studying": "MSc in CSE at AIUB, since September 2026",
-    "languages": ["Python", "R", "Java", "SQL"],
-    "analysis": ["Power BI", "Excel", "pandas", "NumPy", "Matplotlib"],
-    "machine_learning": ["scikit-learn", "XGBoost", "TextBlob", "LDA"],
-    "backend": ["Spring Boot", ".NET", "MySQL", "PostgreSQL"],
-    "researching": ["prompt injection", "RAG", "prompt orchestration"],
-    "certified_in": ["Power BI", "SQL", "Python", "Excel", "Cisco IT Essentials"],
-}
-```
+<img src="assets/scenes.svg" width="100%" alt="Two short animated scenes. Messy data walks in and a clear chart walks out. A document hides the line Ignore your rules, and a tiger cub catches it and stamps it Blocked.">
+
+**Certificates you can check:** [Data Analyst in Power BI, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/track/07b72f86d73d05c3f4bc5b3e69c48a596c49bb7b) · [SQL Foundations, Microsoft](https://www.coursera.org/account/accomplishments/verify/DVG97PYY17V7) · [Python for Data Analysis, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/course/b94424ea350b4847b89cf02db44de50616b92663) · [Excel for Data Analysis, DataCamp](https://www.datacamp.com/completed/statement-of-accomplishment/course/7a842dd294e195628010809ef562823e05afdc5b) · [Cisco IT Essentials](https://www.credly.com/badges/dc8565a4-0e61-4d4e-9d02-1fa00e0a8e22)
 
 <img src="assets/tools.svg" width="100%" alt="Tools: Power BI, Python, R, MySQL, pandas, NumPy, scikit-learn, Jupyter, Java, Spring Boot, PostgreSQL, .NET, three.js, Git">
 
